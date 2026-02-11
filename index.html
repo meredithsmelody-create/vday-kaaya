@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine?</title>
+
+  <!-- bubbly font -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffd6e5; /* baby pink */
+      font-family: 'Baloo 2', cursive;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      color: #c9184a; /* red text */
+      font-size: 42px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 14px 30px;
+      font-size: 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: 'Baloo 2', cursive;
+      color: #c9184a; /* red letters */
+      background-color: #ff8fab; /* darker light pink */
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Will you be my Valentine? 💕</h1>
+    <button id="yes" onclick="yesClicked()">Yes</button>
+    <button id="no">No</button>
+  </div>
+
+  <script>
+    const noButton = document.getElementById("no");
+
+    noButton.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - noButton.offsetWidth);
+      const y = Math.random() * (window.innerHeight - noButton.offsetHeight);
+
+      noButton.style.left = `${x}px`;
+      noButton.style.top = `${y}px`;
+    });
+
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="
+          height: 100vh;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          background: #ffd6e5;
+          font-family: 'Baloo 2', cursive;
+          font-size: 40px;
+          color: #c9184a;
+          text-align: center;
+        ">
+          omg kaaya ilysm!!!! 💖💖💖
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
